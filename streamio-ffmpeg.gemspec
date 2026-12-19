@@ -14,11 +14,12 @@ Gem::Specification.new do |s|
 
   s.add_dependency('multi_json', '~> 1.8')
   s.add_dependency('addressable', '~> 2.8.1')
+  s.add_dependency('logger')
 
+  s.add_development_dependency('webrick', '~> 1.9')
   s.add_development_dependency("rspec", "~> 3")
   s.add_development_dependency("rake", "~> 10.1")
   
-  s.add_dependency('dentaku', '~> 3.5.1')
 
   s.files        = Dir.glob("lib/**/*") + %w(README.md LICENSE CHANGELOG)
 end
